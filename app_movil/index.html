@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#16181d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Inspector RETIE</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icono-192.png">
+  <link rel="apple-touch-icon" href="icono-192.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="marca">
+      <span class="hilos"><i class="h-fase"></i><i class="h-neutro"></i><i class="h-tierra"></i></span>
+      <div>
+        <h1>Inspector RETIE</h1>
+        <p id="estado-modelo">Cargando modelo…</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =============== INSPECCIONAR =============== -->
+    <section id="vista-inspeccionar" class="vista activa">
+      <div id="captura">
+        <div class="visor">
+          <video id="video" playsinline muted></video>
+          <div class="guia"><span>Encuadre la bornera o el tomacorriente dentro del recuadro</span></div>
+          <div id="sin-camara" class="sin-camara oculto">
+            <p>La cámara en vivo no está disponible en este navegador.<br>Use <b>Tomar o subir foto</b>.</p>
+          </div>
+        </div>
+        <div class="acciones">
+          <button id="btn-inspeccionar" class="btn primario" disabled>Inspeccionar</button>
+          <label class="btn secundario" for="archivo">Tomar o subir foto</label>
+          <input id="archivo" type="file" accept="image/*" capture="environment" hidden>
+        </div>
+        <p class="ayuda">Se verifica que la fase (negro, rojo o azul), el neutro (blanco) y la tierra (verde) lleguen a su borne: F o L, N, y T, PE, GND o el símbolo de tierra.</p>
+      </div>
+
+      <div id="resultado" class="oculto">
+        <div id="semaforo" class="semaforo">
+          <div class="luz"></div>
+          <div>
+            <h2 id="veredicto">OK</h2>
+            <p id="sub-veredicto"></p>
+          </div>
+        </div>
+        <canvas id="lienzo"></canvas>
+        <ul id="mensajes" class="mensajes"></ul>
+        <table class="tabla-cables">
+          <thead><tr><th>Pos.</th><th>Cable</th><th>Borne</th><th>Estado</th><th>Conf.</th></tr></thead>
+          <tbody id="tabla-cables"></tbody>
+        </table>
+        <p id="pie-resultado" class="pie"></p>
+        <div class="acciones">
+          <button id="btn-nueva" class="btn primario">Nueva inspección</button>
+          <button id="btn-compartir" class="btn secundario oculto">Compartir</button>
+        </div>
+      </div>
+      <div id="cargando" class="cargando oculto"><div class="giro"></div><p>Analizando conexión…</p></div>
+    </section>
+
+    <!-- =============== HISTORIAL =============== -->
+    <section id="vista-historial" class="vista">
+      <h2 class="titulo">Tablero del turno</h2>
+      <div class="kpis">
+        <div class="kpi"><b id="kpi-total">0</b><span>inspecciones</span></div>
+        <div class="kpi ok"><b id="kpi-ok">0</b><span>aprobadas</span></div>
+        <div class="kpi mal"><b id="kpi-mal">0</b><span>bloqueadas</span></div>
+        <div class="kpi"><b id="kpi-tiempo">0</b><span>ms promedio</span></div>
+      </div>
+      <h3>Tipos de error</h3>
+      <div id="barras-modo" class="barras"></div>
+      <h3>Severidad</h3>
+      <div id="barras-severidad" class="barras"></div>
+      <h3>Registro</h3>
+      <ul id="lista-historial" class="lista"></ul>
+      <div class="acciones">
+        <button id="btn-csv" class="btn secundario">Exportar CSV</button>
+        <button id="btn-borrar" class="btn peligro">Borrar registro</button>
+      </div>
+    </section>
+
+    <!-- =============== AJUSTES =============== -->
+    <section id="vista-ajustes" class="vista">
+      <h2 class="titulo">Ajustes</h2>
+      <label class="campo">Umbral de confianza: <b id="valor-umbral">0.30</b>
+        <input id="umbral" type="range" min="0.1" max="0.8" step="0.05" value="0.3">
+        <small>Más bajo: detecta más cables, pero con más falsas alarmas. Más alto: solo detecciones muy seguras.</small>
+      </label>
+      <div class="campo">
+        <span>Alertas</span>
+        <label class="check"><input id="vibrar" type="checkbox" checked> Vibración</label>
+        <label class="check"><input id="sonido" type="checkbox" checked> Sonido</label>
+      </div>
+      <div class="campo">
+        <span>Modelo</span>
+        <p id="info-modelo" class="info"></p>
+        <label class="btn secundario" for="archivo-modelo">Cargar otro modelo (.onnx + config.json)</label>
+        <input id="archivo-modelo" type="file" accept=".onnx,.json" multiple hidden>
+      </div>
+      <div class="campo info">
+        <p><b>Proyecto final · Visión Computacional con Deep Learning (UAO)</b><br>
+        Leonardo Monsalve Gómez, Alfonso Marino Alfonso López, Juan Esteban Ruiz Calero.<br>
+        Detector entrenado desde cero en PyTorch, ejecutado en el celular con ONNX Runtime Web. Las fotos no salen del teléfono.</p>
+      </div>
+    </section>
+  </main>
+
+  <nav class="pestanas">
+    <button data-vista="inspeccionar" class="activa">Inspeccionar</button>
+    <button data-vista="historial">Historial</button>
+    <button data-vista="ajustes">Ajustes</button>
+  </nav>
+
+  <script src="ort/ort.wasm.min.js"></script>
+  <script src="retie.js" charset="utf-8"></script>
+  <script src="app.js" charset="utf-8"></script>
+</body>
+</html>

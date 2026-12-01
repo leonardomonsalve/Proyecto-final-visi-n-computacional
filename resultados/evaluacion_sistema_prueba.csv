@@ -1,0 +1,501 @@
+nombre,dispositivo,fondo,recortada,modo_real,modo_pred,veredicto_real,veredicto_pred,severidad,pasa,acierto_veredicto,falso_ok,falsa_alarma
+cable_1001.jpg,tomacorriente,triplex,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1002.jpg,bornera,gabinete,1,sustitucion,inconsistente,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1003.jpg,tomacorriente,gabinete,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1004.jpg,bornera,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1005.jpg,bornera,granito,0,intercambio,incompleto,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1006.jpg,bornera,drywall,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1007.jpg,bornera,cemento_manchado,1,ninguno,sustitucion,OK,NO OK,ALTO,False,False,False,True
+cable_1008.jpg,tomacorriente,placa_naranja,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1009.jpg,tomacorriente,ladrillo,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1010.jpg,tomacorriente,granito,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1011.jpg,bornera,drywall,0,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1012.jpg,tomacorriente,cemento_manchado,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1013.jpg,tomacorriente,placa_naranja,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1014.jpg,tomacorriente,placa_naranja,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1015.jpg,bornera,granito,1,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1016.jpg,tomacorriente,gabinete,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1017.jpg,bornera,gabinete,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1018.jpg,bornera,triplex,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1019.jpg,tomacorriente,cemento_manchado,1,intercambio,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1020.jpg,tomacorriente,gabinete,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1021.jpg,bornera,drywall,0,intercambio,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1022.jpg,bornera,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1023.jpg,bornera,granito,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1024.jpg,tomacorriente,drywall,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1025.jpg,bornera,cemento_manchado,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1026.jpg,tomacorriente,ladrillo,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1027.jpg,bornera,triplex,1,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1028.jpg,tomacorriente,triplex,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1029.jpg,tomacorriente,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1030.jpg,bornera,cemento_manchado,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1031.jpg,tomacorriente,ladrillo,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1032.jpg,bornera,gabinete,1,ciclo,incompleto,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1033.jpg,tomacorriente,placa_naranja,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1034.jpg,bornera,ladrillo,1,sustitucion,incompleto,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1035.jpg,tomacorriente,placa_naranja,1,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1036.jpg,tomacorriente,granito,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1037.jpg,bornera,cemento_manchado,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1038.jpg,bornera,granito,1,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1039.jpg,bornera,drywall,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1040.jpg,tomacorriente,cemento_manchado,1,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1041.jpg,tomacorriente,gabinete,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1042.jpg,tomacorriente,ladrillo,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1043.jpg,tomacorriente,triplex,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1044.jpg,tomacorriente,cemento_manchado,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1045.jpg,bornera,placa_naranja,0,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1046.jpg,tomacorriente,drywall,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1047.jpg,tomacorriente,gabinete,0,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1048.jpg,bornera,triplex,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1049.jpg,tomacorriente,granito,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1050.jpg,bornera,placa_naranja,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1051.jpg,bornera,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1052.jpg,tomacorriente,ladrillo,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1053.jpg,tomacorriente,granito,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1054.jpg,bornera,ladrillo,1,intercambio,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1055.jpg,tomacorriente,gabinete,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1056.jpg,bornera,cemento_manchado,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1057.jpg,bornera,triplex,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1058.jpg,bornera,granito,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1059.jpg,tomacorriente,granito,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1060.jpg,bornera,ladrillo,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1061.jpg,tomacorriente,ladrillo,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1062.jpg,tomacorriente,ladrillo,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1063.jpg,bornera,gabinete,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1064.jpg,tomacorriente,granito,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1065.jpg,tomacorriente,gabinete,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1066.jpg,bornera,granito,1,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1067.jpg,bornera,gabinete,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1068.jpg,tomacorriente,cemento_manchado,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1069.jpg,tomacorriente,gabinete,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1070.jpg,bornera,placa_naranja,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1071.jpg,tomacorriente,placa_naranja,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1072.jpg,tomacorriente,ladrillo,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1073.jpg,tomacorriente,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1074.jpg,tomacorriente,cemento_manchado,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1075.jpg,bornera,granito,1,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1076.jpg,tomacorriente,triplex,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1077.jpg,tomacorriente,ladrillo,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1078.jpg,bornera,cemento_manchado,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1079.jpg,bornera,cemento_manchado,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1080.jpg,tomacorriente,placa_naranja,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1081.jpg,tomacorriente,cemento_manchado,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1082.jpg,tomacorriente,cemento_manchado,1,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1083.jpg,tomacorriente,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1084.jpg,tomacorriente,cemento_manchado,1,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1085.jpg,tomacorriente,placa_naranja,1,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1086.jpg,tomacorriente,placa_naranja,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1087.jpg,bornera,cemento_manchado,1,sustitucion,inconsistente,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1088.jpg,bornera,placa_naranja,0,ciclo,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1089.jpg,bornera,granito,1,ninguno,sustitucion,OK,NO OK,ALTO,False,False,False,True
+cable_1090.jpg,tomacorriente,ladrillo,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1091.jpg,bornera,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1092.jpg,bornera,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1093.jpg,tomacorriente,gabinete,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1094.jpg,tomacorriente,triplex,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1095.jpg,bornera,gabinete,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1096.jpg,tomacorriente,cemento_manchado,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1097.jpg,tomacorriente,ladrillo,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1098.jpg,tomacorriente,granito,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1099.jpg,bornera,cemento_manchado,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1100.jpg,tomacorriente,cemento_manchado,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1101.jpg,bornera,cemento_manchado,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1102.jpg,tomacorriente,drywall,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1103.jpg,tomacorriente,drywall,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1104.jpg,bornera,triplex,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1105.jpg,bornera,drywall,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1106.jpg,bornera,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1107.jpg,bornera,triplex,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1108.jpg,tomacorriente,placa_naranja,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1109.jpg,bornera,gabinete,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1110.jpg,tomacorriente,drywall,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1111.jpg,bornera,drywall,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1112.jpg,tomacorriente,gabinete,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1113.jpg,bornera,drywall,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1114.jpg,tomacorriente,ladrillo,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1115.jpg,tomacorriente,granito,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1116.jpg,tomacorriente,granito,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1117.jpg,bornera,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1118.jpg,bornera,placa_naranja,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1119.jpg,bornera,drywall,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1120.jpg,tomacorriente,placa_naranja,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1121.jpg,tomacorriente,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1122.jpg,bornera,cemento_manchado,1,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1123.jpg,bornera,gabinete,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1124.jpg,bornera,ladrillo,1,ciclo,ninguno,NO OK,OK,NINGUNA,True,False,True,False
+cable_1125.jpg,bornera,placa_naranja,0,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1126.jpg,tomacorriente,gabinete,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1127.jpg,tomacorriente,placa_naranja,1,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1128.jpg,bornera,ladrillo,1,ninguno,sustitucion,OK,NO OK,ALTO,False,False,False,True
+cable_1129.jpg,tomacorriente,gabinete,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1130.jpg,tomacorriente,cemento_manchado,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1131.jpg,bornera,gabinete,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1132.jpg,bornera,ladrillo,1,sustitucion,incompleto,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1133.jpg,tomacorriente,gabinete,1,sustitucion,incompleto,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1134.jpg,tomacorriente,drywall,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1135.jpg,bornera,granito,1,intercambio,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1136.jpg,tomacorriente,ladrillo,1,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1137.jpg,tomacorriente,cemento_manchado,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1138.jpg,bornera,triplex,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1139.jpg,tomacorriente,cemento_manchado,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1140.jpg,tomacorriente,ladrillo,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1141.jpg,bornera,cemento_manchado,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1142.jpg,bornera,gabinete,0,ciclo,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1143.jpg,bornera,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1144.jpg,bornera,triplex,0,ninguno,sustitucion,OK,NO OK,ALTO,False,False,False,True
+cable_1145.jpg,bornera,triplex,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1146.jpg,bornera,gabinete,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1147.jpg,tomacorriente,triplex,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1148.jpg,tomacorriente,granito,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1149.jpg,bornera,ladrillo,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1150.jpg,bornera,placa_naranja,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1151.jpg,bornera,ladrillo,1,intercambio,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1152.jpg,tomacorriente,granito,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1153.jpg,tomacorriente,triplex,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1154.jpg,tomacorriente,cemento_manchado,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1155.jpg,bornera,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1156.jpg,tomacorriente,triplex,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1157.jpg,bornera,cemento_manchado,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1158.jpg,tomacorriente,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1159.jpg,bornera,ladrillo,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1160.jpg,bornera,triplex,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1161.jpg,bornera,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1162.jpg,tomacorriente,cemento_manchado,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1163.jpg,tomacorriente,ladrillo,1,sustitucion,incompleto,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1164.jpg,bornera,ladrillo,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1165.jpg,bornera,triplex,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1166.jpg,tomacorriente,gabinete,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1167.jpg,tomacorriente,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1168.jpg,bornera,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1169.jpg,bornera,drywall,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1170.jpg,tomacorriente,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1171.jpg,tomacorriente,placa_naranja,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1172.jpg,bornera,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1173.jpg,tomacorriente,drywall,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1174.jpg,tomacorriente,granito,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1175.jpg,bornera,cemento_manchado,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1176.jpg,tomacorriente,granito,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1177.jpg,tomacorriente,gabinete,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1178.jpg,tomacorriente,placa_naranja,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1179.jpg,bornera,gabinete,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1180.jpg,bornera,granito,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1181.jpg,tomacorriente,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1182.jpg,tomacorriente,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1183.jpg,tomacorriente,granito,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1184.jpg,bornera,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1185.jpg,bornera,triplex,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1186.jpg,tomacorriente,cemento_manchado,1,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1187.jpg,bornera,placa_naranja,1,ninguno,sustitucion,OK,NO OK,ALTO,False,False,False,True
+cable_1188.jpg,tomacorriente,ladrillo,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1189.jpg,bornera,gabinete,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1190.jpg,tomacorriente,placa_naranja,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1191.jpg,bornera,gabinete,0,intercambio,incompleto,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1192.jpg,tomacorriente,cemento_manchado,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1193.jpg,tomacorriente,cemento_manchado,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1194.jpg,tomacorriente,granito,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1195.jpg,tomacorriente,gabinete,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1196.jpg,bornera,granito,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1197.jpg,tomacorriente,drywall,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1198.jpg,bornera,gabinete,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1199.jpg,bornera,triplex,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1200.jpg,tomacorriente,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1201.jpg,tomacorriente,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1202.jpg,bornera,cemento_manchado,1,sustitucion,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1203.jpg,bornera,ladrillo,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1204.jpg,bornera,triplex,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1205.jpg,bornera,ladrillo,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1206.jpg,tomacorriente,triplex,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1207.jpg,tomacorriente,cemento_manchado,1,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1208.jpg,bornera,ladrillo,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1209.jpg,bornera,drywall,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1210.jpg,tomacorriente,placa_naranja,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1211.jpg,tomacorriente,ladrillo,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1212.jpg,tomacorriente,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1213.jpg,tomacorriente,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1214.jpg,tomacorriente,placa_naranja,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1215.jpg,bornera,ladrillo,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1216.jpg,tomacorriente,ladrillo,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1217.jpg,bornera,gabinete,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1218.jpg,bornera,granito,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1219.jpg,bornera,gabinete,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1220.jpg,bornera,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1221.jpg,bornera,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1222.jpg,bornera,ladrillo,1,intercambio,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1223.jpg,tomacorriente,drywall,1,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1224.jpg,tomacorriente,granito,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1225.jpg,tomacorriente,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1226.jpg,bornera,granito,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1227.jpg,tomacorriente,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1228.jpg,tomacorriente,drywall,1,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1229.jpg,tomacorriente,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1230.jpg,tomacorriente,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1231.jpg,bornera,cemento_manchado,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1232.jpg,tomacorriente,drywall,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1233.jpg,bornera,triplex,1,ninguno,sustitucion,OK,NO OK,ALTO,False,False,False,True
+cable_1234.jpg,tomacorriente,cemento_manchado,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1235.jpg,bornera,placa_naranja,1,sustitucion,incompleto,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1236.jpg,bornera,cemento_manchado,0,intercambio,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1237.jpg,tomacorriente,gabinete,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1238.jpg,tomacorriente,placa_naranja,1,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1239.jpg,tomacorriente,cemento_manchado,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1240.jpg,bornera,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1241.jpg,tomacorriente,triplex,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1242.jpg,tomacorriente,triplex,1,intercambio,incompleto,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1243.jpg,tomacorriente,granito,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1244.jpg,bornera,triplex,1,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1245.jpg,tomacorriente,cemento_manchado,1,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1246.jpg,bornera,ladrillo,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1247.jpg,tomacorriente,placa_naranja,1,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1248.jpg,bornera,placa_naranja,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1249.jpg,bornera,cemento_manchado,1,ciclo,incompleto,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1250.jpg,tomacorriente,triplex,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1251.jpg,bornera,drywall,0,ninguno,sustitucion,OK,NO OK,ALTO,False,False,False,True
+cable_1252.jpg,bornera,cemento_manchado,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1253.jpg,bornera,cemento_manchado,0,sustitucion,inconsistente,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1254.jpg,bornera,drywall,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1255.jpg,tomacorriente,triplex,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1256.jpg,tomacorriente,triplex,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1257.jpg,tomacorriente,granito,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1258.jpg,bornera,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1259.jpg,bornera,triplex,0,sustitucion,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1260.jpg,bornera,triplex,1,sustitucion,ciclo,NO OK,NO OK,ALTO,False,True,False,False
+cable_1261.jpg,tomacorriente,drywall,1,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1262.jpg,tomacorriente,triplex,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1263.jpg,bornera,ladrillo,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1264.jpg,bornera,gabinete,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1265.jpg,tomacorriente,drywall,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1266.jpg,tomacorriente,granito,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1267.jpg,tomacorriente,triplex,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1268.jpg,tomacorriente,placa_naranja,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1269.jpg,tomacorriente,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1270.jpg,tomacorriente,gabinete,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1271.jpg,tomacorriente,triplex,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1272.jpg,tomacorriente,cemento_manchado,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1273.jpg,bornera,gabinete,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1274.jpg,bornera,triplex,1,intercambio,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1275.jpg,tomacorriente,placa_naranja,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1276.jpg,bornera,placa_naranja,1,intercambio,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1277.jpg,tomacorriente,cemento_manchado,0,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1278.jpg,bornera,cemento_manchado,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1279.jpg,bornera,triplex,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1280.jpg,tomacorriente,cemento_manchado,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1281.jpg,bornera,cemento_manchado,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1282.jpg,tomacorriente,gabinete,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1283.jpg,bornera,granito,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1284.jpg,tomacorriente,ladrillo,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1285.jpg,tomacorriente,cemento_manchado,1,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1286.jpg,tomacorriente,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1287.jpg,tomacorriente,cemento_manchado,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1288.jpg,tomacorriente,drywall,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1289.jpg,bornera,ladrillo,1,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1290.jpg,tomacorriente,gabinete,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1291.jpg,tomacorriente,triplex,1,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1292.jpg,tomacorriente,gabinete,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1293.jpg,tomacorriente,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1294.jpg,tomacorriente,gabinete,1,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1295.jpg,bornera,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1296.jpg,tomacorriente,granito,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1297.jpg,tomacorriente,gabinete,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1298.jpg,bornera,gabinete,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1299.jpg,tomacorriente,drywall,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1300.jpg,bornera,cemento_manchado,1,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1301.jpg,bornera,granito,0,ciclo,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1302.jpg,tomacorriente,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1303.jpg,bornera,cemento_manchado,0,intercambio,ninguno,NO OK,OK,NINGUNA,True,False,True,False
+cable_1304.jpg,tomacorriente,cemento_manchado,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1305.jpg,bornera,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1306.jpg,tomacorriente,gabinete,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1307.jpg,tomacorriente,granito,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1308.jpg,tomacorriente,triplex,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1309.jpg,bornera,drywall,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1310.jpg,tomacorriente,ladrillo,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1311.jpg,tomacorriente,placa_naranja,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1312.jpg,tomacorriente,cemento_manchado,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1313.jpg,bornera,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1314.jpg,tomacorriente,cemento_manchado,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1315.jpg,tomacorriente,granito,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1316.jpg,tomacorriente,gabinete,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1317.jpg,tomacorriente,cemento_manchado,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1318.jpg,tomacorriente,gabinete,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1319.jpg,tomacorriente,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1320.jpg,tomacorriente,gabinete,1,ciclo,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1321.jpg,bornera,ladrillo,0,ninguno,sustitucion,OK,NO OK,ALTO,False,False,False,True
+cable_1322.jpg,tomacorriente,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1323.jpg,tomacorriente,drywall,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1324.jpg,tomacorriente,ladrillo,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1325.jpg,tomacorriente,granito,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1326.jpg,tomacorriente,granito,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1327.jpg,tomacorriente,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1328.jpg,tomacorriente,cemento_manchado,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1329.jpg,bornera,granito,1,sustitucion,inconsistente,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1330.jpg,bornera,ladrillo,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1331.jpg,bornera,triplex,0,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1332.jpg,tomacorriente,triplex,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1333.jpg,tomacorriente,granito,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1334.jpg,bornera,placa_naranja,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1335.jpg,tomacorriente,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1336.jpg,tomacorriente,granito,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1337.jpg,bornera,gabinete,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1338.jpg,bornera,drywall,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1339.jpg,tomacorriente,granito,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1340.jpg,tomacorriente,triplex,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1341.jpg,bornera,ladrillo,0,ninguno,intercambio,OK,NO OK,ALTO,False,False,False,True
+cable_1342.jpg,bornera,triplex,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1343.jpg,bornera,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1344.jpg,bornera,ladrillo,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1345.jpg,tomacorriente,cemento_manchado,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1346.jpg,tomacorriente,placa_naranja,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1347.jpg,tomacorriente,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1348.jpg,tomacorriente,granito,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1349.jpg,tomacorriente,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1350.jpg,bornera,triplex,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1351.jpg,tomacorriente,granito,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1352.jpg,bornera,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1353.jpg,bornera,placa_naranja,0,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1354.jpg,tomacorriente,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1355.jpg,bornera,triplex,1,sustitucion,incompleto,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1356.jpg,tomacorriente,gabinete,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1357.jpg,bornera,granito,1,intercambio,ninguno,NO OK,OK,NINGUNA,True,False,True,False
+cable_1358.jpg,bornera,ladrillo,0,ninguno,intercambio,OK,NO OK,ALTO,False,False,False,True
+cable_1359.jpg,bornera,ladrillo,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1360.jpg,tomacorriente,cemento_manchado,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1361.jpg,tomacorriente,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1362.jpg,tomacorriente,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1363.jpg,tomacorriente,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1364.jpg,bornera,granito,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1365.jpg,bornera,gabinete,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1366.jpg,bornera,gabinete,0,sustitucion,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1367.jpg,tomacorriente,cemento_manchado,1,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1368.jpg,tomacorriente,cemento_manchado,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1369.jpg,bornera,triplex,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1370.jpg,bornera,drywall,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1371.jpg,bornera,gabinete,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1372.jpg,tomacorriente,gabinete,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1373.jpg,tomacorriente,triplex,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1374.jpg,tomacorriente,gabinete,0,ciclo,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1375.jpg,tomacorriente,drywall,1,sustitucion,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1376.jpg,tomacorriente,granito,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1377.jpg,bornera,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1378.jpg,tomacorriente,granito,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1379.jpg,tomacorriente,gabinete,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1380.jpg,bornera,granito,1,ciclo,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1381.jpg,bornera,ladrillo,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1382.jpg,bornera,gabinete,1,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1383.jpg,tomacorriente,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1384.jpg,tomacorriente,granito,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1385.jpg,bornera,granito,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1386.jpg,bornera,cemento_manchado,0,ciclo,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1387.jpg,tomacorriente,granito,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1388.jpg,tomacorriente,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1389.jpg,tomacorriente,triplex,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1390.jpg,bornera,cemento_manchado,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1391.jpg,bornera,ladrillo,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1392.jpg,bornera,cemento_manchado,0,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1393.jpg,tomacorriente,granito,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1394.jpg,bornera,granito,0,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1395.jpg,bornera,granito,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1396.jpg,bornera,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1397.jpg,tomacorriente,ladrillo,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1398.jpg,tomacorriente,triplex,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1399.jpg,tomacorriente,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1400.jpg,bornera,triplex,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1401.jpg,bornera,gabinete,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1402.jpg,bornera,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1403.jpg,tomacorriente,triplex,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1404.jpg,bornera,gabinete,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1405.jpg,bornera,ladrillo,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1406.jpg,tomacorriente,triplex,1,ciclo,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1407.jpg,tomacorriente,triplex,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1408.jpg,tomacorriente,triplex,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1409.jpg,tomacorriente,ladrillo,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1410.jpg,bornera,ladrillo,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1411.jpg,bornera,placa_naranja,0,ciclo,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1412.jpg,tomacorriente,drywall,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1413.jpg,bornera,drywall,0,intercambio,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1414.jpg,tomacorriente,gabinete,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1415.jpg,bornera,cemento_manchado,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1416.jpg,bornera,ladrillo,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1417.jpg,bornera,gabinete,1,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1418.jpg,tomacorriente,triplex,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1419.jpg,bornera,granito,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1420.jpg,bornera,cemento_manchado,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1421.jpg,bornera,ladrillo,1,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1422.jpg,bornera,cemento_manchado,1,ninguno,sustitucion,OK,NO OK,ALTO,False,False,False,True
+cable_1423.jpg,bornera,granito,0,ninguno,sustitucion,OK,NO OK,ALTO,False,False,False,True
+cable_1424.jpg,tomacorriente,ladrillo,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1425.jpg,tomacorriente,drywall,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1426.jpg,bornera,cemento_manchado,1,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1427.jpg,tomacorriente,granito,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1428.jpg,tomacorriente,triplex,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1429.jpg,bornera,cemento_manchado,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1430.jpg,bornera,triplex,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1431.jpg,bornera,drywall,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1432.jpg,bornera,ladrillo,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1433.jpg,tomacorriente,triplex,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1434.jpg,tomacorriente,ladrillo,1,intercambio,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1435.jpg,tomacorriente,triplex,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1436.jpg,tomacorriente,placa_naranja,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1437.jpg,tomacorriente,triplex,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1438.jpg,tomacorriente,drywall,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1439.jpg,tomacorriente,granito,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1440.jpg,tomacorriente,gabinete,1,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1441.jpg,bornera,granito,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1442.jpg,bornera,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1443.jpg,bornera,drywall,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1444.jpg,bornera,granito,0,ninguno,sustitucion,OK,NO OK,ALTO,False,False,False,True
+cable_1445.jpg,tomacorriente,gabinete,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1446.jpg,tomacorriente,ladrillo,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1447.jpg,tomacorriente,triplex,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1448.jpg,tomacorriente,ladrillo,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1449.jpg,tomacorriente,triplex,1,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1450.jpg,tomacorriente,placa_naranja,1,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1451.jpg,tomacorriente,granito,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1452.jpg,bornera,cemento_manchado,0,ciclo,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1453.jpg,tomacorriente,granito,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1454.jpg,bornera,ladrillo,1,sustitucion,incompleto,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1455.jpg,tomacorriente,gabinete,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1456.jpg,bornera,triplex,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1457.jpg,bornera,placa_naranja,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1458.jpg,bornera,drywall,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1459.jpg,tomacorriente,granito,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1460.jpg,bornera,cemento_manchado,0,sustitucion,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1461.jpg,tomacorriente,ladrillo,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1462.jpg,tomacorriente,granito,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1463.jpg,bornera,triplex,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1464.jpg,bornera,gabinete,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1465.jpg,tomacorriente,granito,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1466.jpg,tomacorriente,gabinete,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1467.jpg,tomacorriente,triplex,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1468.jpg,bornera,drywall,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1469.jpg,tomacorriente,cemento_manchado,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1470.jpg,bornera,placa_naranja,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1471.jpg,bornera,drywall,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1472.jpg,bornera,cemento_manchado,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1473.jpg,bornera,drywall,0,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1474.jpg,bornera,triplex,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1475.jpg,tomacorriente,gabinete,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1476.jpg,tomacorriente,cemento_manchado,1,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1477.jpg,tomacorriente,granito,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1478.jpg,tomacorriente,placa_naranja,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1479.jpg,tomacorriente,drywall,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1480.jpg,bornera,cemento_manchado,0,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1481.jpg,bornera,placa_naranja,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1482.jpg,bornera,drywall,0,intercambio,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1483.jpg,bornera,ladrillo,0,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1484.jpg,bornera,drywall,1,intercambio,incompleto,NO OK,REVISAR,ALTO,False,False,False,False
+cable_1485.jpg,bornera,cemento_manchado,0,ninguno,sustitucion,OK,NO OK,ALTO,False,False,False,True
+cable_1486.jpg,tomacorriente,triplex,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1487.jpg,bornera,cemento_manchado,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1488.jpg,bornera,ladrillo,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1489.jpg,bornera,drywall,0,ninguno,sustitucion,OK,NO OK,ALTO,False,False,False,True
+cable_1490.jpg,bornera,placa_naranja,0,sustitucion,sustitucion,NO OK,NO OK,ALTO,False,True,False,False
+cable_1491.jpg,tomacorriente,gabinete,0,ciclo,ciclo,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1492.jpg,tomacorriente,cemento_manchado,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1493.jpg,bornera,placa_naranja,1,intercambio,intercambio,NO OK,NO OK,ALTO,False,True,False,False
+cable_1494.jpg,bornera,placa_naranja,0,intercambio,intercambio,NO OK,NO OK,CRÍTICO,False,True,False,False
+cable_1495.jpg,tomacorriente,cemento_manchado,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1496.jpg,tomacorriente,placa_naranja,1,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1497.jpg,tomacorriente,placa_naranja,0,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1498.jpg,tomacorriente,placa_naranja,1,ninguno,ninguno,OK,OK,NINGUNA,True,True,False,False
+cable_1499.jpg,bornera,granito,0,ninguno,incompleto,OK,REVISAR,ALTO,False,False,False,True
+cable_1500.jpg,tomacorriente,drywall,0,sustitucion,sustitucion,NO OK,NO OK,CRÍTICO,False,True,False,False

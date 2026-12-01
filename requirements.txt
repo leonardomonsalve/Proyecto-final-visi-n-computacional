@@ -1,0 +1,12 @@
+torch>=2.2
+torchvision>=0.17
+torchmetrics>=1.3
+pycocotools>=2.0
+opencv-python>=4.8
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+gradio>=4.0        # solo para app_gradio.py
+

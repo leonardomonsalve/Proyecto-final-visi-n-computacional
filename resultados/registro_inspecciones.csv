@@ -1,0 +1,31 @@
+fecha_hora,imagen,veredicto,modo_error,severidad,n_cables,detalle,tiempo_ms
+2026-12-01T05:51:47,cable_1314.jpg,NO OK,intercambio,CRÍTICO,3,P1:neutro_correcto | P2:fase_invertida | P3:tierra_invertida,16.6
+2026-12-01T05:51:47,cable_1266.jpg,NO OK,intercambio,ALTO,3,P1:tierra_correcta | P2:fase_invertida | P3:neutro_invertido,11.8
+2026-12-01T05:51:47,cable_1164.jpg,NO OK,intercambio,ALTO,3,P1:neutro_invertido | P2:fase_invertida | P3:tierra_correcta,11.8
+2026-12-01T05:51:47,cable_1042.jpg,NO OK,ciclo,CRÍTICO,3,P1:tierra_invertida | P2:neutro_invertido | P3:fase_invertida,10.9
+2026-12-01T05:51:47,cable_1062.jpg,NO OK,intercambio,ALTO,3,P1:tierra_correcta | P2:neutro_invertido | P3:fase_invertida,10.6
+2026-12-01T05:51:47,cable_1426.jpg,NO OK,sustitucion,CRÍTICO,3,P1:neutro_correcto | P2:fase_invertida | P3:fase_correcta,11.9
+2026-12-01T05:51:47,cable_1225.jpg,OK,ninguno,NINGUNA,3,P1:tierra_correcta | P2:neutro_correcto | P3:fase_correcta,10.8
+2026-12-01T05:51:47,cable_1358.jpg,NO OK,intercambio,ALTO,3,P1:tierra_invertida | P2:neutro_invertido | P3:fase_correcta,10.6
+2026-12-01T05:51:47,cable_1393.jpg,OK,ninguno,NINGUNA,3,P1:fase_correcta | P2:neutro_correcto | P3:tierra_correcta,10.2
+2026-12-01T05:51:47,cable_1014.jpg,OK,ninguno,NINGUNA,3,P1:tierra_correcta | P2:neutro_correcto | P3:fase_correcta,10.9
+2026-12-01T05:51:47,cable_1405.jpg,NO OK,sustitucion,ALTO,3,P1:fase_correcta | P2:neutro_correcto | P3:neutro_invertido,11.8
+2026-12-01T05:51:47,cable_1120.jpg,NO OK,sustitucion,ALTO,3,P1:tierra_correcta | P2:fase_correcta | P3:fase_invertida,10.8
+2026-12-01T05:51:47,cable_1132.jpg,REVISAR,incompleto,ALTO,2,P1:fase_correcta | P2:neutro_correcto,10.6
+2026-12-01T05:51:47,cable_1269.jpg,OK,ninguno,NINGUNA,3,P1:tierra_correcta | P2:neutro_correcto | P3:fase_correcta,10.4
+2026-12-01T05:51:47,cable_1199.jpg,NO OK,sustitucion,ALTO,3,P1:tierra_correcta | P2:fase_invertida | P3:fase_correcta,10.9
+2026-12-01T05:51:47,cable_1454.jpg,REVISAR,incompleto,ALTO,2,P1:tierra_correcta | P2:fase_correcta,10.5
+2026-12-01T05:51:47,cable_1414.jpg,NO OK,intercambio,ALTO,3,P1:fase_correcta | P2:tierra_invertida | P3:neutro_invertido,10.4
+2026-12-01T05:51:47,cable_1242.jpg,REVISAR,incompleto,ALTO,2,P1:tierra_correcta | P2:neutro_correcto,11.0
+2026-12-01T05:51:47,cable_1125.jpg,REVISAR,incompleto,ALTO,2,P1:fase_correcta | P2:neutro_correcto,11.5
+2026-12-01T05:51:47,cable_1223.jpg,NO OK,sustitucion,CRÍTICO,3,P1:fase_invertida | P2:fase_correcta | P3:neutro_correcto,10.6
+2026-12-01T05:51:47,cable_1069.jpg,NO OK,intercambio,ALTO,3,P1:tierra_invertida | P2:fase_correcta | P3:neutro_invertido,15.4
+2026-12-01T05:51:47,cable_1205.jpg,OK,ninguno,NINGUNA,3,P1:tierra_correcta | P2:neutro_correcto | P3:fase_correcta,16.2
+2026-12-01T05:51:47,cable_1017.jpg,NO OK,sustitucion,CRÍTICO,3,P1:tierra_correcta | P2:neutro_correcto | P3:tierra_invertida,10.4
+2026-12-01T05:51:47,cable_1371.jpg,NO OK,intercambio,ALTO,3,P1:tierra_correcta | P2:fase_invertida | P3:neutro_invertido,10.0
+2026-12-01T05:51:47,cable_1419.jpg,NO OK,intercambio,ALTO,3,P1:tierra_correcta | P2:fase_invertida | P3:neutro_invertido,10.3
+2026-12-01T05:51:47,cable_1150.jpg,OK,ninguno,NINGUNA,3,P1:tierra_correcta | P2:neutro_correcto | P3:fase_correcta,10.8
+2026-12-01T05:51:47,cable_1152.jpg,OK,ninguno,NINGUNA,3,P1:neutro_correcto | P2:fase_correcta | P3:tierra_correcta,10.7
+2026-12-01T05:51:47,cable_1498.jpg,OK,ninguno,NINGUNA,3,P1:tierra_correcta | P2:fase_correcta | P3:neutro_correcto,10.7
+2026-12-01T05:51:47,cable_1401.jpg,NO OK,intercambio,ALTO,3,P1:tierra_correcta | P2:neutro_invertido | P3:fase_invertida,10.1
+2026-12-01T05:51:47,cable_1451.jpg,NO OK,sustitucion,ALTO,3,P1:fase_correcta | P2:fase_invertida | P3:tierra_correcta,11.0

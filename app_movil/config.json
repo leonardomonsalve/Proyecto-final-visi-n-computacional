@@ -1,0 +1,35 @@
+{
+ "tam": 384,
+ "base": 32,
+ "usar_skip": false,
+ "media": [
+  0.5946,
+  0.5174,
+  0.4528
+ ],
+ "std": [
+  0.2125,
+  0.2083,
+  0.2311
+ ],
+ "clases": [
+  "fase_correcta",
+  "neutro_correcto",
+  "tierra_correcta",
+  "fase_invertida",
+  "neutro_invertido",
+  "tierra_invertida"
+ ],
+ "umbral": 0.6,
+ "experimento": "C · sin skip",
+ "metricas_prueba": {
+  "mAP50": 0.912514865398407,
+  "mAP75": 0.8753222227096558,
+  "mAP50_95": 0.6726747751235962,
+  "exactitud_veredicto": 0.884,
+  "deteccion_de_errores (recall NO OK)": 0.9901960784313726,
+  "tasa_falso_ok": 0.00980392156862745,
+  "tasa_falsa_alarma": 0.1958762886597938,
+  "exactitud_tipo_error": 0.828
+ }
+}
